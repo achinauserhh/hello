@@ -81,6 +81,41 @@
 | FALSE | `hello.false` | 用 FALSE 解释器运行 |
 | Whitespace | `hello.ws` | 用 Whitespace 解释器运行（仅制表符/空格/换行有效） |
 
+## 更多语言补充
+
+| 语言 | 文件 | 运行命令（示例） |
+|------|------|----------------|
+| D | `hello.d` | `dmd hello.d && ./hello` 或 `rdmd hello.d` |
+| Ada | `hello.adb` | `gnatmake hello.adb && ./hello` |
+| COBOL | `hello.cob` | `cobc -x hello.cob && ./hello` |
+| Forth | `hello.forth` | `gforth hello.forth` |
+| Tcl | `hello.tcl` | `tclsh hello.tcl` |
+| AWK | `hello.awk` | `awk -f hello.awk` |
+| Scheme | `hello.scm` | `guile hello.scm` 或 `racket hello.scm` |
+| Common Lisp | `hello.lisp` | `sbcl --script hello.lisp` |
+| Emacs Lisp | `hello.el` | 在 Emacs 中 `M-x eval-buffer` |
+| Batch (Windows) | `hello.bat` | 双击或 `cmd /c hello.bat` |
+| Vim script | `hello.vim` | `vim -es -u NONE -c 'source hello.vim' -c 'qa!'` |
+| AppleScript | `hello.applescript` | `osascript hello.applescript` |
+| AutoHotkey | `hello.ahk` | 用 AutoHotkey 运行 `hello.ahk` |
+| Wolfram Language | `hello.wl` | `wolframscript -f hello.wl` |
+| Nushell | `hello.nu` | `nu hello.nu` |
+| Raku | `hello.raku` | `raku hello.raku` |
+| Haxe | `Hello.hx` | `haxe --main Hello --interp` |
+| Elm | `hello.elm` | 用 `elm repl` 或编译到网页 |
+| Solidity | `hello.sol` | 在 Remix / Foundry 中编译部署 |
+| WebAssembly (WAT) | `hello.wat` | `wat2wasm hello.wat` |
+| VHDL | `hello.vhd` | 用 GHDL 等仿真器运行 |
+| Verilog | `hello.verilog` | 用 Icarus Verilog：`iverilog -o hello hello.verilog && ./hello` |
+| Odin | `hello.odin` | `odin run hello.odin` |
+| Gleam | `hello.gleam` | `gleam run` |
+| Mojo | `hello.mojo` | `mojo hello.mojo` |
+| Smalltalk | `hello.st` | 在 Pharo / Squeak 中 file in |
+| Zsh | `hello.zsh` | `zsh hello.zsh` |
+| PureScript | `hello.purs` | `purs compile hello.purs && node index.js` |
+| ReasonML | `hello.re` | 用 `bsb` / `rescript` 编译运行 |
+| Lean | `hello.lean` | `lean --run hello.lean` |
+
 ## 快速体验（无编译器）
 
 若本机未安装编译器，可优先运行以下无需编译的语言：

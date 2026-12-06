@@ -1,4 +1,4 @@
-Hello World 支持语言列表（共 52 个文件，约 50 种语言）
+Hello World 支持语言列表（共 84 个文件，约 84 种语言）
 
 一、主流编程语言
 1.  Python        - hello.py
@@ -65,5 +65,37 @@ Hello World 支持语言列表（共 52 个文件，约 50 种语言）
 52. ArnoldC    - hello.arnoldc
 53. FALSE      - hello.false
 54. Whitespace - hello.ws
+
+七、更多语言补充（More Languages）
+55. D                - hello.d
+56. Ada              - hello.adb
+57. COBOL            - hello.cob
+58. Forth            - hello.forth
+59. Tcl              - hello.tcl
+60. AWK              - hello.awk
+61. Scheme           - hello.scm
+62. Common Lisp      - hello.lisp
+63. Emacs Lisp       - hello.el
+64. Batch (Windows)  - hello.bat
+65. Vim script       - hello.vim
+66. AppleScript      - hello.applescript
+67. AutoHotkey       - hello.ahk
+68. Wolfram Language - hello.wl
+69. Nushell          - hello.nu
+70. Raku             - hello.raku
+71. Haxe             - Hello.hx
+72. Elm              - hello.elm
+73. Solidity         - hello.sol
+74. WebAssembly(WAT) - hello.wat
+75. VHDL             - hello.vhd
+76. Verilog          - hello.verilog
+77. Odin             - hello.odin
+78. Gleam            - hello.gleam
+79. Mojo             - hello.mojo
+80. Smalltalk        - hello.st
+81. Zsh              - hello.zsh
+82. PureScript       - hello.purs
+83. ReasonML         - hello.re
+84. Lean             - hello.lean
 
 运行说明请参考同目录下的 README.md。
