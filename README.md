@@ -59,6 +59,28 @@
 
 4. 所有文件输出均为 `Hello, World!`（带换行），便于统一验证。
 
+## 新增语言与趣味/垃圾语言
+
+| 语言 | 文件 | 运行命令（示例） |
+|------|------|----------------|
+| MATLAB / Octave | `hello_matlab.m` | `octave hello_matlab.m` 或 `matlab -r hello_matlab` |
+| Objective-C | `hello_objc.m` | `clang -fobjc-arc -framework Foundation hello_objc.m -o hello_objc && ./hello_objc` |
+| Pascal | `hello.pas` | `fpc hello.pas && ./hello` |
+| Fortran | `hello.f90` | `gfortran hello.f90 -o hello && ./hello` |
+| Prolog | `hello.pro` | `swipl hello.pro` 或 `prolog -f hello.pro` |
+| CSS | `hello.css` | 配合 HTML 在浏览器中查看效果 |
+| Fish Shell | `hello.fish` | `fish hello.fish` |
+| Makefile | `Makefile` | `make` |
+| Dockerfile | `Dockerfile` | `docker build -t hello . && docker run hello` |
+| Brainfuck | `hello.bf` | 用 Brainfuck 解释器运行，输出 `Hello, World!` |
+| LOLCODE | `hello.lol` | `lci hello.lol` |
+| Befunge | `hello.befunge` | 用 Befunge-93 解释器运行 |
+| INTERCAL | `hello.i` | `ick hello.i` |
+| Chef | `hello.chef` | 用 Chef 解释器运行（输出对应 ASCII 码） |
+| ArnoldC | `hello.arnoldc` | 用 ArnoldC 编译器/解释器运行 |
+| FALSE | `hello.false` | 用 FALSE 解释器运行 |
+| Whitespace | `hello.ws` | 用 Whitespace 解释器运行（仅制表符/空格/换行有效） |
+
 ## 快速体验（无编译器）
 
 若本机未安装编译器，可优先运行以下无需编译的语言：
