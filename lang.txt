@@ -1,0 +1,69 @@
+Hello World 支持语言列表（共 52 个文件，约 50 种语言）
+
+一、主流编程语言
+1.  Python        - hello.py
+2.  JavaScript    - hello.js
+3.  TypeScript    - hello.ts
+4.  Java          - Hello.java
+5.  C             - hello.c
+6.  C++           - hello.cpp
+7.  C#            - Hello.cs
+8.  Go            - hello.go
+9.  Rust          - hello.rs
+10. PHP           - hello.php
+11. Ruby          - hello.rb
+12. Swift         - hello.swift
+13. Kotlin        - Hello.kt
+14. Dart          - hello.dart
+15. Lua           - hello.lua
+16. Perl          - hello.pl
+17. R             - hello.R
+18. Bash/Shell    - hello.sh
+19. PowerShell    - hello.ps1
+20. Scala         - Hello.scala
+21. Elixir        - hello.exs
+22. Haskell       - hello.hs
+23. Julia         - hello.jl
+24. VB.NET        - Hello.vb
+25. F#            - hello.fs
+26. Groovy        - hello.groovy
+27. Erlang        - hello.erl
+28. Clojure       - hello.clj
+29. Racket        - hello.rkt
+30. V             - hello.v
+31. Zig           - hello.zig
+32. Nim           - hello.nim
+33. Crystal       - hello.cr
+34. OCaml         - hello.ml
+
+二、系统/底层语言
+35. Assembly (x86-64) - hello.asm
+
+三、Web 与标记语言
+36. HTML - hello.html
+37. CSS  - hello.css
+38. SQL  - hello.sql
+
+四、构建 / 配置文件
+39. Makefile  - Makefile
+40. Dockerfile - Dockerfile
+
+五、其他实用语言
+41. MATLAB / Octave - hello_matlab.m
+42. Objective-C     - hello_objc.m
+43. Pascal          - hello.pas
+44. Fortran         - hello.f90
+45. Prolog          - hello.pro
+46. Fish Shell      - hello.fish
+
+六、趣味 / 垃圾语言（Esoteric Languages）
+47. Brainfuck  - hello.bf
+48. LOLCODE    - hello.lol
+49. Befunge    - hello.befunge
+50. INTERCAL   - hello.i
+51. Chef       - hello.chef
+52. ArnoldC    - hello.arnoldc
+53. FALSE      - hello.false
+54. Whitespace - hello.ws
+
+运行说明请参考同目录下的 README.md。
